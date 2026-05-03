@@ -1,0 +1,1 @@
+To run this code, you'll need to run it in the same place that contains a folder named "data" and that folder will need to contain the file "PS_20174392719_1491204439457_log.csv" as downloaded from the Kaggle site here: https://www.kaggle.com/datasets/ealaxi/paysim1?resource=download
